@@ -11,7 +11,7 @@ import joblib
 import numpy as np
 from flask import Flask, render_template, request, jsonify
 
-# ── Bootstrap: auto-train if model doesn't exist ──────────────────────────────
+# ── Bootstrap: auto-train  ──────────────────────────────
 MODEL_PATH  = "models/fault_detector.pkl"
 SCALER_PATH = "models/scaler.pkl"
 
